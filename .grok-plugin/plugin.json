@@ -1,0 +1,33 @@
+{
+  "name": "craftsman",
+  "description": "Refuses edits that break your architecture rules before they reach disk, and holds your pipeline to the same rules.",
+  "version": "4.27.1",
+  "author": {
+    "name": "Alexandre Mallet",
+    "email": "contact@buldee.com",
+    "url": "https://github.com/BULDEE"
+  },
+  "homepage": "https://github.com/BULDEE/ai-craftsman-superpowers",
+  "repository": "https://github.com/BULDEE/ai-craftsman-superpowers",
+  "license": "Apache-2.0",
+  "keywords": [
+    "ddd",
+    "domain-driven-design",
+    "clean-architecture",
+    "tdd",
+    "craftsman",
+    "software-engineering",
+    "code-quality",
+    "symfony",
+    "react",
+    "typescript",
+    "php",
+    "testing",
+    "refactoring",
+    "methodology",
+    "quality-metrics",
+    "static-analysis",
+    "sentry"
+  ],
+  "hooks": "./hooks/hooks.json"
+}
